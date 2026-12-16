@@ -1,0 +1,44 @@
+[
+  {
+    "model": "Ratio index",
+    "auc": 0.915136,
+    "ap": 0.286221,
+    "gini": 0.830272,
+    "recall": 0.727273,
+    "precision": 0.172662,
+    "tn": 1750,
+    "fp": 230,
+    "fn": 18,
+    "tp": 48,
+    "cutoff": -4.343485,
+    "validation_recall": 0.820513
+  },
+  {
+    "model": "Logistic",
+    "auc": 0.935407,
+    "ap": 0.367485,
+    "gini": 0.870814,
+    "recall": 0.80303,
+    "precision": 0.207031,
+    "tn": 1777,
+    "fp": 203,
+    "fn": 13,
+    "tp": 53,
+    "cutoff": 0.567141,
+    "validation_recall": 0.820513
+  },
+  {
+    "model": "Boosting",
+    "auc": 0.930249,
+    "ap": 0.351547,
+    "gini": 0.860499,
+    "recall": 0.863636,
+    "precision": 0.178683,
+    "tn": 1718,
+    "fp": 262,
+    "fn": 9,
+    "tp": 57,
+    "cutoff": 0.142258,
+    "validation_recall": 0.820513
+  }
+]
